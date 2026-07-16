@@ -8,11 +8,10 @@
 		<version>4.1.0</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.example</groupId>
-	<artifactId>demo</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
+	<groupId>com.sovhyria</groupId>
+	<artifactId>skincare-tracker</artifactId>
+	<name>skincare-tracker</name>
+	<description>Skincare routine tracker</description>
 	<url/>
 	<licenses>
 		<license/>
